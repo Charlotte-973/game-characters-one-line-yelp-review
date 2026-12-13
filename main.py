@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Write a one-line Yelp-style review by a game character rating its player."""
+
+# One star: the AFK hours, the rent owed, and the bard's song as the turn.
 import os
 
 LINE = (
